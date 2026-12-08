@@ -1,0 +1,18 @@
+=== Security Log Analysis ===
+IP Address: 192.168.1.10
+Failed Login Attempts: 3
+ALERT: Suspicious activity detected!
+---------------------------
+IP Address: 192.168.1.30
+Failed Login Attempts: 3
+ALERT: Suspicious activity detected!
+---------------------------
+IP Address: 192.168.1.40
+Failed Login Attempts: 3
+ALERT: Suspicious activity detected!
+---------------------------
+=== Security Summary ===
+Total Events: 11
+Successful Logins: 2
+Failed Logins: 9
+Suspicious IP Addresses: 3
